@@ -1,0 +1,139 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Marketplace in Zanzibar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html, body { height: 100%; }
+
+    /* Background image (attached) */
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #ffffff;
+      line-height: 1.6;
+
+      /* <-- Attached image URL here -->
+      background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    /* optional dim overlay so text stays readable */
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.36); /* tweak opacity if needed */
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1; /* above overlay */
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    h1, h2 { font-weight: 700; margin-bottom: 1rem; }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2rem; }
+
+    p { margin-bottom: 1.2rem; color: #e8eef2; }
+
+    /* Glassy card */
+    .glassy {
+      background: rgba(152, 200, 219, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 18px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+
+    /* Buttons */
+    .glassy-btn {
+      display: inline-block;
+      padding: 0.8rem 1.6rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255,255,255,0.14);
+      background: rgba(116, 216, 227, 0.08);
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.25s;
+      margin-top: 1rem;
+    }
+    .glassy-btn:hover {
+      background: rgba(255,255,255,0.12);
+      transform: translateY(-2px);
+    }
+
+    /* Admin link */
+    .admin-link {
+      display: inline-block;
+      margin-top: 1rem;
+      font-weight: 700;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px){
+      h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+      .glassy { padding: 1.5rem; }
+      .container { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- overlay to improve contrast -->
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <div class="container">
+
+    <!-- HERO -->
+    <section class="glassy" style="text-align:center;">
+      <h1>Online Marketplace in Zanzibar</h1>
+      <p>Discover Zanzibar’s finest local products – fashion, perfumes, groceries, crafts, and more. Shop safely, pay easily, and get fast delivery across the islands.</p>
+      <a href="/admin/" class="glassy-btn admin-link">Go to Admin</a>
+    </section>
+
+    <!-- ICONIC SHOP -->
+    <section class="glassy">
+      <h2>Iconic Shops & Sellers</h2>
+      <p>We feature iconic local shops from all over Zanzibar. From the historic streets of Stone Town to the bustling markets of Michenzani, you can explore the most authentic products.</p>
+      <p>Experience unique shopping with trusted sellers who provide quality, reliability, and care in every product.</p>
+      <a href="/contact/" class="glassy-btn">Contact Us</a>
+    </section>
+
+    <!-- ABOUT US -->
+    <section class="glassy">
+      <h2>About Us</h2>
+      <p>Our marketplace connects customers directly with local sellers in Zanzibar. We aim to bring convenience, authenticity, and speed to every shopping experience.</p>
+      <p>From stylish outfits to fresh groceries and handmade crafts, we support local businesses while providing customers with the best products.</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="glassy" id="contact">
+      <h2>Contact</h2>
+      <p>📍 Locations: Michenzani & Stone Town, Zanzibar</p>
+      <p>📞 Call / WhatsApp: +255 711 252 758</p>
+      <p>🌐 Website: <a href="https://infaanwebdesigner.free.nf" target="_blank" class="glassy-btn">Visit Website</a></p>
+      <p>Follow us on Instagram for latest products and updates.</p>
+    </section>
+
+  </div>
+
+</body>
+</html>
